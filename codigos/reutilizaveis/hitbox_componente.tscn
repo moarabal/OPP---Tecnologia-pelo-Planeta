@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://3roksndcuhnf"]
+
+[ext_resource type="Script" uid="uid://dutdxvefw176" path="res://codigos/reutilizaveis/hitbox_componente.gd" id="1_ingcp"]
+
+[node name="hitbox_componente" type="Area2D" unique_id=981545926]
+script = ExtResource("1_ingcp")

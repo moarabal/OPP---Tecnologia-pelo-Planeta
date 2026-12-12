@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dcmohlxg2wilt"]
+
+[ext_resource type="Script" uid="uid://bb3be0dghely7" path="res://codigos/reutilizaveis/vida.gd" id="1_rvh2p"]
+
+[node name="vida_componente" type="Node" unique_id=1766676352]
+script = ExtResource("1_rvh2p")

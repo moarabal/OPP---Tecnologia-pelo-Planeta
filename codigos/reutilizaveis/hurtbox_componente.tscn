@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dercyoobtjsdj"]
+
+[ext_resource type="Script" uid="uid://cgtlljnxmxvbi" path="res://codigos/reutilizaveis/hurtbox_componente.gd" id="1_mr46q"]
+
+[node name="hurtbox_componente" type="Area2D" unique_id=950279406]
+script = ExtResource("1_mr46q")

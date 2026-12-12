@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://bhnhhmt4nu1wu"]
+
+[ext_resource type="Texture2D" uid="uid://bspnvrrbx8oux" path="res://sprites/belolixo.png" id="1_dvwgt"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_dtglo"]
+
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=859836962]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=556721469]
+shape = SubResource("CircleShape2D_dtglo")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=339726]
+texture = ExtResource("1_dvwgt")

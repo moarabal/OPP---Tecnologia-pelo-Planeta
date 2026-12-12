@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://wif5kobbsp44"]
+
+[ext_resource type="Texture2D" uid="uid://ccwnmujtxp36r" path="res://fundos/churrascaria_gaucha.png" id="1_4s8tl"]
+[ext_resource type="PackedScene" uid="uid://bm08s21dlwev5" path="res://perso_e_obj/player.tscn" id="2_j7yu6"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_u0ya7"]
+size = Vector2(1047.8274, 20)
+
+[node name="lvl_coleta1" type="Node2D" unique_id=491417830]
+y_sort_enabled = true
+
+[node name="ChurrascariaGaucha" type="Sprite2D" parent="." unique_id=82929813]
+z_index = -15
+position = Vector2(789.36847, 462)
+scale = Vector2(1.5263159, 1.5263158)
+texture = ExtResource("1_4s8tl")
+
+[node name="colisao_do_mundo" type="Area2D" parent="ChurrascariaGaucha" unique_id=1067761504]
+position = Vector2(-517, -302)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ChurrascariaGaucha/colisao_do_mundo" unique_id=614084097]
+position = Vector2(516.7586, 240.4138)
+shape = SubResource("RectangleShape2D_u0ya7")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="ChurrascariaGaucha/colisao_do_mundo" unique_id=37031299]
+position = Vector2(522, 611.89655)
+shape = SubResource("RectangleShape2D_u0ya7")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="ChurrascariaGaucha/colisao_do_mundo" unique_id=976069459]
+position = Vector2(-11.310364, 391.10345)
+rotation = 1.5707964
+shape = SubResource("RectangleShape2D_u0ya7")
+
+[node name="CollisionShape2D5" type="CollisionShape2D" parent="ChurrascariaGaucha/colisao_do_mundo" unique_id=1617407481]
+position = Vector2(1045.4827, 353.75864)
+rotation = 1.5707964
+shape = SubResource("RectangleShape2D_u0ya7")
+
+[node name="player" parent="." unique_id=828373267 instance=ExtResource("2_j7yu6")]
+position = Vector2(197, 628)
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1446510762 groups=["camera_principal"]]

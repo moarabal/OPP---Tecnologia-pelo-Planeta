@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://bm08s21dlwev5"]
+
+[ext_resource type="Script" uid="uid://bhjviked5tl6q" path="res://codigos/player.gd" id="1_e213c"]
+[ext_resource type="Texture2D" uid="uid://oje7yuy8oqt8" path="res://sprites/player.png" id="2_wfqsr"]
+[ext_resource type="Script" uid="uid://cgtlljnxmxvbi" path="res://codigos/reutilizaveis/hurtbox_componente.gd" id="3_of8di"]
+[ext_resource type="Script" uid="uid://bb3be0dghely7" path="res://codigos/reutilizaveis/vida.gd" id="4_jeibu"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_u0ya7"]
+radius = 9.0
+height = 23.8
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_dtglo"]
+radius = 8.0
+height = 24.0
+
+[node name="player" type="CharacterBody2D" unique_id=828373267]
+script = ExtResource("1_e213c")
+
+[node name="player_sprite" type="Sprite2D" parent="." unique_id=1784206548]
+scale = Vector2(0.9, 0.9)
+texture = ExtResource("2_wfqsr")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="player_sprite" unique_id=1686403735]
+
+[node name="colisaoplayer" type="CollisionShape2D" parent="." unique_id=1191231148]
+visible = false
+position = Vector2(0, -7)
+scale = Vector2(9, 10)
+shape = SubResource("CapsuleShape2D_u0ya7")
+
+[node name="HurtboxComponente" type="Area2D" parent="." unique_id=617106492]
+visible = false
+script = ExtResource("3_of8di")
+metadata/_custom_type_script = "uid://cgtlljnxmxvbi"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HurtboxComponente" unique_id=720738637]
+position = Vector2(0, -6)
+scale = Vector2(9, 10)
+shape = SubResource("CapsuleShape2D_dtglo")
+debug_color = Color(0.9973839, 0, 0.17695853, 0.41960785)
+
+[node name="VidaComponente" type="Node" parent="." unique_id=1613721363]
+script = ExtResource("4_jeibu")
+metadata/_custom_type_script = "uid://bb3be0dghely7"
+
+[node name="RemoteTransform2D" type="RemoteTransform2D" parent="." unique_id=2125545687]
