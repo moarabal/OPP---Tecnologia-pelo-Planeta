@@ -8,6 +8,8 @@ radius = 9.0
 height = 23.8
 
 [node name="player" type="CharacterBody2D" unique_id=828373267]
+collision_layer = 2
+collision_mask = 5
 script = ExtResource("1_e213c")
 
 [node name="player_sprite" type="Sprite2D" parent="." unique_id=1784206548]
@@ -17,7 +19,6 @@ texture = ExtResource("2_wfqsr")
 [node name="AnimationPlayer" type="AnimationPlayer" parent="player_sprite" unique_id=1686403735]
 
 [node name="colisaoplayer" type="CollisionShape2D" parent="." unique_id=1191231148]
-visible = false
 position = Vector2(0, -7)
 scale = Vector2(9, 10)
 shape = SubResource("CapsuleShape2D_u0ya7")

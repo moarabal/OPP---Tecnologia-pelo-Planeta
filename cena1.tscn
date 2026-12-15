@@ -15,24 +15,26 @@ position = Vector2(789.36847, 462)
 scale = Vector2(1.5263159, 1.5263158)
 texture = ExtResource("1_4s8tl")
 
-[node name="colisao_do_mundo" type="Area2D" parent="ChurrascariaGaucha" unique_id=1067761504]
-position = Vector2(-517, -302)
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1045205996]
+position = Vector2(0.26312256, 1.0526123)
+scale = Vector2(1.5263159, 1.5263158)
+collision_mask = 15
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="ChurrascariaGaucha/colisao_do_mundo" unique_id=614084097]
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="StaticBody2D" unique_id=37031299]
+position = Vector2(522.00006, 611.89655)
+shape = SubResource("RectangleShape2D_u0ya7")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=614084097]
 position = Vector2(516.7586, 240.4138)
 shape = SubResource("RectangleShape2D_u0ya7")
 
-[node name="CollisionShape2D3" type="CollisionShape2D" parent="ChurrascariaGaucha/colisao_do_mundo" unique_id=37031299]
-position = Vector2(522, 611.89655)
-shape = SubResource("RectangleShape2D_u0ya7")
-
-[node name="CollisionShape2D4" type="CollisionShape2D" parent="ChurrascariaGaucha/colisao_do_mundo" unique_id=976069459]
-position = Vector2(-11.310364, 391.10345)
+[node name="CollisionShape2D5" type="CollisionShape2D" parent="StaticBody2D" unique_id=1617407481]
+position = Vector2(1045.4827, 353.75864)
 rotation = 1.5707964
 shape = SubResource("RectangleShape2D_u0ya7")
 
-[node name="CollisionShape2D5" type="CollisionShape2D" parent="ChurrascariaGaucha/colisao_do_mundo" unique_id=1617407481]
-position = Vector2(1045.4827, 353.75864)
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="StaticBody2D" unique_id=976069459]
+position = Vector2(-11.310361, 391.10345)
 rotation = 1.5707964
 shape = SubResource("RectangleShape2D_u0ya7")
 
