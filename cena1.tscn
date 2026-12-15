@@ -1,14 +1,16 @@
 [gd_scene format=3 uid="uid://wif5kobbsp44"]
 
 [ext_resource type="Texture2D" uid="uid://ccwnmujtxp36r" path="res://fundos/churrascaria_gaucha.png" id="1_4s8tl"]
+[ext_resource type="Script" uid="uid://c2cbxd5nmr773" path="res://codigos/cena_lixos.gd" id="1_p6d6i"]
 [ext_resource type="PackedScene" uid="uid://bm08s21dlwev5" path="res://perso_e_obj/player.tscn" id="2_j7yu6"]
 [ext_resource type="PackedScene" uid="uid://dua8ko3u5hh1s" path="res://perso_e_obj/lixos.tscn" id="3_smt6k"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_u0ya7"]
 size = Vector2(1047.8274, 20)
 
-[node name="lvl_coleta1" type="Node2D" unique_id=491417830]
+[node name="lvl_coleta1" type="Node2D" unique_id=491417830 groups=["nome"]]
 y_sort_enabled = true
+script = ExtResource("1_p6d6i")
 
 [node name="ChurrascariaGaucha" type="Sprite2D" parent="." unique_id=82929813]
 z_index = -15
@@ -44,8 +46,22 @@ position = Vector2(197, 628)
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1446510762 groups=["camera_principal"]]
 
-[node name="Area2D" parent="." unique_id=1177770397 instance=ExtResource("3_smt6k")]
+[node name="Node" type="Node" parent="." unique_id=1522460838]
+
+[node name="Area2D" parent="Node" unique_id=1177770397 instance=ExtResource("3_smt6k")]
 position = Vector2(446, 652)
 
-[node name="Area2D2" parent="." unique_id=2037512862 instance=ExtResource("3_smt6k")]
+[node name="Area2D2" parent="Node" unique_id=2037512862 instance=ExtResource("3_smt6k")]
 position = Vector2(674, 500)
+
+[node name="Area2D3" parent="Node" unique_id=136035391 instance=ExtResource("3_smt6k")]
+position = Vector2(1096, 715)
+
+[node name="Area2D4" parent="Node" unique_id=801676280 instance=ExtResource("3_smt6k")]
+position = Vector2(1231, 475)
+
+[node name="Area2D5" parent="Node" unique_id=878072842 instance=ExtResource("3_smt6k")]
+position = Vector2(822, 655)
+
+[node name="Area2D6" parent="Node" unique_id=1764437025 instance=ExtResource("3_smt6k")]
+position = Vector2(603, 822)
