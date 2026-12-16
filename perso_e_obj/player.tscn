@@ -7,6 +7,11 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_mhijs"]
 size = Vector2(13.888889, 23.1)
 
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_euvdy"]
+random_pitch = 1.1256435
+streams_count = 1
+stream_0/stream = ExtResource("3_euvdy")
+
 [node name="player" type="CharacterBody2D" unique_id=828373267]
 collision_layer = 2
 collision_mask = 5
@@ -27,7 +32,8 @@ shape = SubResource("RectangleShape2D_mhijs")
 [node name="RemoteTransform2D" type="RemoteTransform2D" parent="." unique_id=2125545687]
 
 [node name="passos" type="AudioStreamPlayer" parent="." unique_id=1867074857]
-stream = ExtResource("3_euvdy")
+stream = SubResource("AudioStreamRandomizer_euvdy")
+volume_db = -16.898
 
 [node name="Timer" type="Timer" parent="." unique_id=1961849466]
 wait_time = 0.3
