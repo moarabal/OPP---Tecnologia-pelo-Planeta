@@ -63,8 +63,6 @@ shape = SubResource("RectangleShape2D_0vhhd")
 [node name="player" parent="." unique_id=828373267 instance=ExtResource("3_hbk00")]
 position = Vector2(453, 463)
 
-[node name="Camera2D" type="Camera2D" parent="." unique_id=1446510762 groups=["camera_principal"]]
-
 [node name="Node" type="Node" parent="." unique_id=1522460838]
 
 [node name="Area2D" parent="Node" unique_id=1177770397 instance=ExtResource("4_0vhhd")]

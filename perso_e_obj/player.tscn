@@ -38,3 +38,9 @@ volume_db = -16.898
 [node name="Timer" type="Timer" parent="." unique_id=1961849466]
 wait_time = 0.3
 one_shot = true
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=46294611]
+limit_left = -1164
+limit_top = -637
+limit_right = 2743
+limit_bottom = 1562

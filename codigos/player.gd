@@ -13,9 +13,9 @@ const max_speed = 400.0
 const acel = 4000.0
 const friction = 2800.0
 func _ready() -> void:
+	pass
 
-	var camera = get_tree().get_first_node_in_group("camera_principal")
-	remote_transform_2d.remote_path = camera.get_path()
+
 
 
 func _physics_process(delta: float) -> void:
