@@ -1,14 +1,18 @@
 extends Area2D
 
 @onready var coleta: AudioStreamPlayer = $coleta
+@export var textura:Texture2D
+
+@onready var sprite_2d: Sprite2D = $Sprite2D
 
 
 
 
 
-# Called when the node enters the scene tree for the first time.
+
 func _ready() -> void:
-	pass # Replace with function body.
+	if textura != null:
+		sprite_2d.texture = textura
 	
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
