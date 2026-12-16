@@ -6,7 +6,9 @@
 [ext_resource type="PackedScene" uid="uid://dua8ko3u5hh1s" path="res://perso_e_obj/lixos.tscn" id="4_0vhhd"]
 [ext_resource type="Script" uid="uid://bruepnhyugjv5" path="res://codigos/control.gd" id="5_ilvqv"]
 [ext_resource type="AudioStream" uid="uid://bbxs88ots7ib" path="res://sons/WhatsApp Audio 2026-12-15 at 21.45.03.mp3" id="6_ilvqv"]
-[ext_resource type="PackedScene" uid="uid://dyo6ylbbl17fn" path="res://niveis/hud.tscn" id="7_hbk00"]
+[ext_resource type="Texture2D" uid="uid://v5mt1wnfmn4j" path="res://sprites/lixosaco.png" id="7_0vhhd"]
+[ext_resource type="Script" uid="uid://y80nfrg2p8t7" path="res://niveis/control.gd" id="7_ut5ds"]
+[ext_resource type="Texture2D" uid="uid://bba4poctt4o2f" path="res://sprites/ampulheta.png" id="8_ut5ds"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_u0ya7"]
 size = Vector2(2715.4653, 20)
@@ -53,7 +55,7 @@ rotation = -3.1415925
 shape = SubResource("RectangleShape2D_0vhhd")
 
 [node name="player" parent="." unique_id=828373267 instance=ExtResource("3_hbk00")]
-position = Vector2(-68, 349)
+position = Vector2(453, 463)
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1446510762 groups=["camera_principal"]]
 
@@ -92,6 +94,70 @@ stream = ExtResource("6_ilvqv")
 volume_db = -26.402
 autoplay = true
 
-[node name="hud" parent="." unique_id=137026166 instance=ExtResource("7_hbk00")]
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=825353056]
+
+[node name="Control" type="Control" parent="CanvasLayer" unique_id=211201297]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("7_ut5ds")
+
+[node name="MarginContainer" type="MarginContainer" parent="CanvasLayer/Control" unique_id=133623758]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 8
+theme_override_constants/margin_bottom = 8
+
+[node name="lixos" type="HBoxContainer" parent="CanvasLayer/Control/MarginContainer" unique_id=1479646696]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+offset_transform_enabled = true
+offset_transform_scale = Vector2(0.5, 0.5)
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/Control/MarginContainer/lixos" unique_id=1966580371]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+offset_transform_enabled = true
+texture = ExtResource("7_0vhhd")
+
+[node name="Lixos_counter" type="Label" parent="CanvasLayer/Control/MarginContainer/lixos" unique_id=469894628]
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 150
+text = "00/27"
+
+[node name="tempo" type="HBoxContainer" parent="CanvasLayer/Control/MarginContainer" unique_id=2006147899]
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 0
+
+[node name="timer_counter" type="Label" parent="CanvasLayer/Control/MarginContainer/tempo" unique_id=879314947]
+layout_mode = 2
+offset_transform_enabled = true
+offset_transform_position = Vector2(80, 0)
+offset_transform_scale = Vector2(0.5, 0.5)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 150
+text = "00:00"
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/Control/MarginContainer/tempo" unique_id=1886320147]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(-70, 0)
+offset_transform_scale = Vector2(0.7, 0.7)
+texture = ExtResource("8_ut5ds")
 
 [connection signal="timeout" from="Control/Timer" to="Control" method="_on_timer_timeout"]

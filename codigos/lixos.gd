@@ -4,11 +4,7 @@ extends Area2D
 
 
 
-func pega_lixos():
-	var nome = get_tree().get_first_node_in_group("nome")
-	if nome:
-		nome.lixos_quantidade += 1
-		print(nome.lixos_quantidade)
+
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -19,15 +15,12 @@ func _process(delta: float) -> void:
 	pass
 	
 func _on_body_entered(body: Node2D) -> void:
-	set_deferred("monitoring", false)
-	visible = false
-	
-	pega_lixos()
+
+	Globals.lixos+=1
 	coleta.play()
-	
-	await coleta.finished
-	
 	queue_free()
+	
+	print(Globals.lixos)
 	
 	
 	

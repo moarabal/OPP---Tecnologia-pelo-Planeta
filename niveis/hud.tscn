@@ -15,10 +15,10 @@ grow_vertical = 2
 
 [node name="Label" type="Label" parent="Control" unique_id=1927948017]
 layout_mode = 1
-offset_left = 66.0
-offset_top = 43.0
-offset_right = 256.0
-offset_bottom = 126.0
+offset_left = 322.0
+offset_top = 91.0
+offset_right = 512.0
+offset_bottom = 174.0
 text = "0/67"
 label_settings = SubResource("LabelSettings_u0ya7")
 
@@ -30,12 +30,12 @@ layout_mode = 1
 anchors_preset = 5
 anchor_left = 0.5
 anchor_right = 0.5
-offset_left = -81.0
-offset_top = 48.0
-offset_right = 109.0
-offset_bottom = 131.0
+offset_left = 175.0
+offset_top = 96.0
+offset_right = 365.0
+offset_bottom = 179.0
 grow_horizontal = 2
-text = "6:07"
+text = "6:07	"
 label_settings = SubResource("LabelSettings_u0ya7")
 
 [node name="Sprite2D" type="Sprite2D" parent="Control/Label2" unique_id=930021905]
