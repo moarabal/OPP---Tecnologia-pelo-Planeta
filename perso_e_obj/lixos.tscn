@@ -1,7 +1,6 @@
 [gd_scene format=3 uid="uid://dua8ko3u5hh1s"]
 
 [ext_resource type="Script" uid="uid://iafaqqmex6iy" path="res://codigos/lixos.gd" id="1_ajuhv"]
-[ext_resource type="Texture2D" uid="uid://cgptn8fwrlnwk" path="res://sprites/lixo.png" id="2_ajuhv"]
 [ext_resource type="AudioStream" uid="uid://ceh18txjwyiid" path="res://sons/pop_1.wav" id="3_35vrv"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_mbunm"]
@@ -14,7 +13,6 @@ collision_mask = 2
 script = ExtResource("1_ajuhv")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=2013060210]
-texture = ExtResource("2_ajuhv")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=834249606]
 position = Vector2(-1, 13)
