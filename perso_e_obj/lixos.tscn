@@ -2,12 +2,13 @@
 
 [ext_resource type="Script" uid="uid://iafaqqmex6iy" path="res://codigos/lixos.gd" id="1_ajuhv"]
 [ext_resource type="Texture2D" uid="uid://cgptn8fwrlnwk" path="res://sprites/lixo.png" id="2_ajuhv"]
+[ext_resource type="AudioStream" uid="uid://ceh18txjwyiid" path="res://sons/pop_1.wav" id="3_35vrv"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_mbunm"]
 radius = 55.0
 height = 228.0
 
-[node name="Area2D" type="Area2D" unique_id=1177770397]
+[node name="Area2D" type="Area2D" unique_id=1177770397 groups=["nome"]]
 collision_layer = 4
 collision_mask = 2
 script = ExtResource("1_ajuhv")
@@ -19,5 +20,8 @@ texture = ExtResource("2_ajuhv")
 position = Vector2(-1, 13)
 rotation = 1.5707964
 shape = SubResource("CapsuleShape2D_mbunm")
+
+[node name="coleta" type="AudioStreamPlayer" parent="." unique_id=191499352]
+stream = ExtResource("3_35vrv")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]

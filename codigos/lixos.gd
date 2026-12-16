@@ -1,5 +1,9 @@
 extends Area2D
 
+@onready var coleta: AudioStreamPlayer = $coleta
+
+
+
 func pega_lixos():
 	var nome = get_tree().get_first_node_in_group("nome")
 	if nome:
@@ -15,8 +19,15 @@ func _process(delta: float) -> void:
 	pass
 	
 func _on_body_entered(body: Node2D) -> void:
-	queue_free()
+	set_deferred("monitoring", false)
+	visible = false
+	
 	pega_lixos()
+	coleta.play()
+	
+	await coleta.finished
+	
+	queue_free()
 	
 	
 	

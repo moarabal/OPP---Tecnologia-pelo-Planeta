@@ -5,7 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://bm08s21dlwev5" path="res://perso_e_obj/player.tscn" id="3_hbk00"]
 [ext_resource type="PackedScene" uid="uid://dua8ko3u5hh1s" path="res://perso_e_obj/lixos.tscn" id="4_0vhhd"]
 [ext_resource type="Script" uid="uid://bruepnhyugjv5" path="res://codigos/control.gd" id="5_ilvqv"]
-[ext_resource type="AudioStream" uid="uid://ccxkfk5em08c" path="res://sons/MHRAP - Tipo Minato (SPOTISAVER).mp3" id="6_ilvqv"]
+[ext_resource type="AudioStream" uid="uid://bbxs88ots7ib" path="res://sons/WhatsApp Audio 2026-12-15 at 21.45.03.mp3" id="6_ilvqv"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_u0ya7"]
 size = Vector2(1047.8274, 20)
@@ -80,6 +80,7 @@ autostart = true
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=2112828665]
 stream = ExtResource("6_ilvqv")
+volume_db = -26.402
 autoplay = true
 
 [connection signal="timeout" from="Control/Timer" to="Control" method="_on_timer_timeout"]

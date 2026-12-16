@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://bhjviked5tl6q" path="res://codigos/player.gd" id="1_e213c"]
 [ext_resource type="Texture2D" uid="uid://oje7yuy8oqt8" path="res://sprites/player.png" id="2_wfqsr"]
+[ext_resource type="AudioStream" uid="uid://c7lgknmhfvmrg" path="res://sons/foley_footstep_concrete_1.wav" id="3_euvdy"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_u0ya7"]
 radius = 9.0
@@ -24,3 +25,10 @@ scale = Vector2(9, 10)
 shape = SubResource("CapsuleShape2D_u0ya7")
 
 [node name="RemoteTransform2D" type="RemoteTransform2D" parent="." unique_id=2125545687]
+
+[node name="passos" type="AudioStreamPlayer" parent="." unique_id=1867074857]
+stream = ExtResource("3_euvdy")
+
+[node name="Timer" type="Timer" parent="." unique_id=1961849466]
+wait_time = 0.3
+one_shot = true

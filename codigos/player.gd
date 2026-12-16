@@ -2,6 +2,8 @@ extends CharacterBody2D
 
 @onready var remote_transform_2d: RemoteTransform2D = $RemoteTransform2D
 @onready var player_sprite: Sprite2D = $player_sprite
+@onready var passos: AudioStreamPlayer = $passos
+@onready var timer: Timer = $Timer
 
 #const SPEED = 300.0
 #const JUMP_VELOCITY = -400.0
@@ -38,6 +40,11 @@ func player_movement(delta) -> void:
 		velocity += (input * acel * delta)
 		velocity = velocity.limit_length(max_speed)
 		wobble(delta)
+		
+		if timer.is_stopped():
+			passos.play()
+			timer.start()
+		
 	else:
 		if velocity.length()>(friction*delta):
 			velocity-= velocity.normalized() * (friction*delta)
