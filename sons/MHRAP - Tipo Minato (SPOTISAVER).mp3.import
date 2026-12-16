@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://ccxkfk5em08c"
+path="res://.godot/imported/MHRAP - Tipo Minato (SPOTISAVER).mp3-7c8b8d2ee31bdf8209edb0626ebeb6ac.mp3str"
+
+[deps]
+
+source_file="res://sons/MHRAP - Tipo Minato (SPOTISAVER).mp3"
+dest_files=["res://.godot/imported/MHRAP - Tipo Minato (SPOTISAVER).mp3-7c8b8d2ee31bdf8209edb0626ebeb6ac.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
