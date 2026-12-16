@@ -24,6 +24,10 @@ func _on_body_entered(body: Node2D) -> void:
 	coleta.play()
 	queue_free()
 	
+	if Globals.lixos == 13:
+		Globals.Tminutos = Globals.minutos
+		Globals.Tsegundos = Globals.segundos
+	
 	print(Globals.lixos)
 	
 	

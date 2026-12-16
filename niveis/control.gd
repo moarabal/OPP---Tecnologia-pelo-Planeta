@@ -7,12 +7,15 @@ extends Control
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 
-	lixos_counter.text = str("%02d" % Globals.lixos,"/todos")
+	lixos_counter.text = str("%02d" % Globals.lixos,"/13")
 	timer_counter.text = str("%02d" % Globals.minutos, ":", "%02d" % Globals.segundos)
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 
-	lixos_counter.text = str("%02d" % Globals.lixos, "/todos")
+	lixos_counter.text = str("%02d" % Globals.lixos, "/13")
 	timer_counter.text = str("%02d" % Globals.minutos, ":", "%02d" % Globals.segundos)
+
+	if Globals.lixos == 13:
+		visible = false

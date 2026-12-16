@@ -62,22 +62,43 @@ position = Vector2(453, 463)
 [node name="Node" type="Node" parent="." unique_id=1522460838]
 
 [node name="Area2D" parent="Node" unique_id=1177770397 instance=ExtResource("4_0vhhd")]
-position = Vector2(446, 652)
+position = Vector2(1263, 409)
 
 [node name="Area2D2" parent="Node" unique_id=2037512862 instance=ExtResource("4_0vhhd")]
-position = Vector2(674, 500)
+position = Vector2(792, 1033)
 
 [node name="Area2D3" parent="Node" unique_id=136035391 instance=ExtResource("4_0vhhd")]
-position = Vector2(1096, 715)
+position = Vector2(-109, 1026)
 
 [node name="Area2D4" parent="Node" unique_id=801676280 instance=ExtResource("4_0vhhd")]
-position = Vector2(1231, 475)
+position = Vector2(-665, 705)
+
+[node name="Area2D7" parent="Node" unique_id=57986072 instance=ExtResource("4_0vhhd")]
+position = Vector2(-1010, 195)
+
+[node name="Area2D8" parent="Node" unique_id=2012881226 instance=ExtResource("4_0vhhd")]
+position = Vector2(-4, 85)
+
+[node name="Area2D9" parent="Node" unique_id=386385008 instance=ExtResource("4_0vhhd")]
+position = Vector2(779, 122)
+
+[node name="Area2D10" parent="Node" unique_id=22880994 instance=ExtResource("4_0vhhd")]
+position = Vector2(1528, 872)
+
+[node name="Area2D11" parent="Node" unique_id=399815639 instance=ExtResource("4_0vhhd")]
+position = Vector2(1972, 1071)
+
+[node name="Area2D12" parent="Node" unique_id=109767924 instance=ExtResource("4_0vhhd")]
+position = Vector2(1742, 148)
+
+[node name="Area2D13" parent="Node" unique_id=1339340779 instance=ExtResource("4_0vhhd")]
+position = Vector2(2490, 836)
 
 [node name="Area2D5" parent="Node" unique_id=878072842 instance=ExtResource("4_0vhhd")]
-position = Vector2(822, 655)
+position = Vector2(2582, 23)
 
 [node name="Area2D6" parent="Node" unique_id=1764437025 instance=ExtResource("4_0vhhd")]
-position = Vector2(603, 822)
+position = Vector2(-952, 1081)
 
 [node name="Control" type="Control" parent="." unique_id=1859941277]
 layout_mode = 3
