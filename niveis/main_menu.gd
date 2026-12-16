@@ -23,5 +23,5 @@ func _on_fade_timer_timeout() -> void:
 	print("cabou tempo")
 	if button_type=="PLAY":
 		print("sabe que e start")
-		get_tree().change_scene_to_file("res://cena1.tscn")
+		get_tree().change_scene_to_file("res://niveis/cena1.tscn")
 		
