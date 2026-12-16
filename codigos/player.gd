@@ -9,7 +9,7 @@ extends CharacterBody2D
 #const JUMP_VELOCITY = -400.0
 var time: float = 0
 
-const max_speed = 4000.0
+const max_speed = 400.0
 const acel = 4000.0
 const friction = 2800.0
 func _ready() -> void:
