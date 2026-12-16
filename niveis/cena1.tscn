@@ -15,6 +15,7 @@
 [ext_resource type="Texture2D" uid="uid://bceh3vdj0001k" path="res://sprites/lixos/ovo.png" id="8_wn5he"]
 [ext_resource type="Texture2D" uid="uid://dgvgqhjeq7anv" path="res://sprites/lixos/papel.png" id="9_sj2n0"]
 [ext_resource type="Texture2D" uid="uid://bfdap782wot7b" path="res://sprites/lixos/saco.png" id="10_n08jc"]
+[ext_resource type="PackedScene" uid="uid://c5gt0lqh21ykb" path="res://elementos_visuais/fade_transitions.tscn" id="16_y0s3b"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_u0ya7"]
 size = Vector2(2715.4653, 20)
@@ -197,5 +198,7 @@ offset_transform_enabled = true
 offset_transform_position = Vector2(-70, 0)
 offset_transform_scale = Vector2(0.7, 0.7)
 texture = ExtResource("8_ut5ds")
+
+[node name="fade_transitions" parent="." unique_id=175222459 instance=ExtResource("16_y0s3b")]
 
 [connection signal="timeout" from="Control/Timer" to="Control" method="_on_timer_timeout"]

@@ -2,15 +2,14 @@ extends Node2D
 
 var lixos_quantidade = 0
 
-# Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	pass # Replace with function body.
+	$fade_transitions/AnimationPlayer.play("fade_out")
 
 
-# Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	pass
+	if Globals.lixos == 13:
+		get_tree().change_scene_to_file("res://niveis/cena_pabens.tscn")
 
 
 func _on_timer_timeout() -> void:
-	pass # Replace with function body.
+	pass 
