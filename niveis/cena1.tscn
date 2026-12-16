@@ -12,7 +12,7 @@
 size = Vector2(2715.4653, 20)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0vhhd"]
-size = Vector2(375.52136, 159.68985)
+size = Vector2(375.52136, 64.16377)
 
 [node name="lvl_coleta1" type="Node2D" unique_id=491417830 groups=["nome"]]
 y_sort_enabled = true
@@ -48,12 +48,12 @@ rotation = 1.5707964
 shape = SubResource("RectangleShape2D_u0ya7")
 
 [node name="CollisionShape2D6" type="CollisionShape2D" parent="StaticBody2D" unique_id=2089206349]
-position = Vector2(-289.10345, 174.89658)
+position = Vector2(-285.8275, 107.43536)
 rotation = -3.1415925
 shape = SubResource("RectangleShape2D_0vhhd")
 
 [node name="player" parent="." unique_id=828373267 instance=ExtResource("3_hbk00")]
-position = Vector2(197, 628)
+position = Vector2(-68, 349)
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1446510762 groups=["camera_principal"]]
 

@@ -4,9 +4,8 @@
 [ext_resource type="Texture2D" uid="uid://oje7yuy8oqt8" path="res://sprites/player.png" id="2_wfqsr"]
 [ext_resource type="AudioStream" uid="uid://c7lgknmhfvmrg" path="res://sons/foley_footstep_concrete_1.wav" id="3_euvdy"]
 
-[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_u0ya7"]
-radius = 9.0
-height = 23.8
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mhijs"]
+size = Vector2(13.888889, 23.1)
 
 [node name="player" type="CharacterBody2D" unique_id=828373267]
 collision_layer = 2
@@ -20,9 +19,9 @@ texture = ExtResource("2_wfqsr")
 [node name="AnimationPlayer" type="AnimationPlayer" parent="player_sprite" unique_id=1686403735]
 
 [node name="colisaoplayer" type="CollisionShape2D" parent="." unique_id=1191231148]
-position = Vector2(0, -7)
+position = Vector2(-0.5, -22.500002)
 scale = Vector2(9, 10)
-shape = SubResource("CapsuleShape2D_u0ya7")
+shape = SubResource("RectangleShape2D_mhijs")
 
 [node name="RemoteTransform2D" type="RemoteTransform2D" parent="." unique_id=2125545687]
 
