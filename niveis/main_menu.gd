@@ -24,4 +24,15 @@ func _on_fade_timer_timeout() -> void:
 	if button_type=="PLAY":
 		print("sabe que e start")
 		get_tree().change_scene_to_file("res://niveis/cena1.tscn")
+	
+	#elif button_type=="CONFIG":
+		#get_tree().change_scene_to_file(me_mata)
+		#print("config")
 		
+
+
+func _on_config_pressed() -> void:
+	button_type = "CONFIG"
+	$fade_transitions.show()
+	$fade_transitions/fade_timer.start()
+	$fade_transitions/AnimationPlayer.play("fade_in")
