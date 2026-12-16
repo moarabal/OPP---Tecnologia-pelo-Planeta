@@ -31,8 +31,8 @@ func _on_fade_timer_timeout() -> void:
 		
 
 
-func _on_config_pressed() -> void:
-	button_type = "CONFIG"
-	$fade_transitions.show()
-	$fade_transitions/fade_timer.start()
-	$fade_transitions/AnimationPlayer.play("fade_in")
+#func _on_config_pressed() -> void:
+	#button_type = "CONFIG"
+	#$fade_transitions.show()
+	#$fade_transitions/fade_timer.start()
+	#$fade_transitions/AnimationPlayer.play("fade_in")

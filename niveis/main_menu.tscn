@@ -44,10 +44,10 @@ flat = true
 
 [node name="CONFIG" type="Button" parent="button_manager" unique_id=540311446]
 layout_mode = 0
-offset_left = -405.0
-offset_top = 195.0
-offset_right = 627.0
-offset_bottom = 1227.0
+offset_left = -1261.0
+offset_top = 412.0
+offset_right = -229.0
+offset_bottom = 1444.0
 offset_transform_enabled = true
 offset_transform_scale = Vector2(0.15, 0.15)
 icon = ExtResource("3_gllgq")
