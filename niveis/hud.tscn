@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://dyo6ylbbl17fn"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_u0ya7"]
+font_size = 60
+
+[node name="hud" type="CanvasLayer" unique_id=137026166]
+
+[node name="Control" type="Control" parent="." unique_id=1632013994]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="Control" unique_id=1927948017]
+layout_mode = 1
+offset_left = 66.0
+offset_top = 43.0
+offset_right = 256.0
+offset_bottom = 126.0
+text = "0/67"
+label_settings = SubResource("LabelSettings_u0ya7")
+
+[node name="Sprite2D" type="Sprite2D" parent="Control/Label" unique_id=1966831538]
+position = Vector2(-66, -43)
+
+[node name="Label2" type="Label" parent="Control" unique_id=647715533]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -81.0
+offset_top = 48.0
+offset_right = 109.0
+offset_bottom = 131.0
+grow_horizontal = 2
+text = "6:07"
+label_settings = SubResource("LabelSettings_u0ya7")
+
+[node name="Sprite2D" type="Sprite2D" parent="Control/Label2" unique_id=930021905]
+position = Vector2(-724, -91)
